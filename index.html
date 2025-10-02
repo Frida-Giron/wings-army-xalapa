@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Halloween en Wings Army Xalapa! | Landing Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================================================
+        CODIGO CSS INCRUSTADO
+        ================================================
+        */
+
+        /* Paleta de Colores:
+            Negro: #111111 (Base Oscura)
+            Naranja Intenso: #FF6B00 (Destacados, CTA)
+            Morado Oscuro: #4A235A (Fondos/Secciones)
+            Verde Lima: #C1FF72 (Acentos/Highlights)
+            Rojo: #FF0000 (Alertas/CTA Secundario)
+            Blanco: #FFFFFF (Texto sobre oscuro)
+        */
+
+        /* Base y Mobile-First (Prioritario) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif; /* Texto cuerpo legible */
+            color: #FFFFFF; /* Texto blanco sobre fondos oscuros */
+            background-color: #111111; /* Fondo principal negro */
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Metal Mania', cursive; /* Fuente bold con personalidad para Títulos */
+            text-align: center;
+            color: #FF6B00; /* Naranja Intenso para Títulos */
+            margin-bottom: 15px;
+        }
+
+        section {
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        /* 1. Header */
+        .header {
+            background-color: #4A235A; /* Morado Oscuro */
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid #FF6B00;
+        }
+
+        .header .logo img {
+            width: 120px; /* Tamaño del logo en mobile */
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            color: #C1FF72; /* Verde Lima */
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 10px;
+            transition: background-color 0.3s, transform 0.2s; /* Efectos hover sutiles */
+        }
+
+        .primary-cta {
+            background-color: #FF0000; /* Rojo para el CTA destacado */
+            color: #FFFFFF;
+        }
+
+        .primary-cta:hover {
+            background-color: #CC0000;
+            transform: scale(1.05);
+        }
+
+        .secondary-cta {
+            background-color: #FF6B00; /* Naranja Intenso */
+            color: #111111; /* Texto negro sobre claros */
+            margin: 5px;
+        }
+
+        .secondary-cta:hover {
+            background-color: #FF8A33;
+            transform: scale(1.05);
+        }
+
+        /* 2. Hero Section */
+        .hero-section {
+            background-color: #111111;
+            position: relative;
+            padding: 40px 15px;
+        }
+
+        .hero-content {
+            z-index: 2;
+            position: relative;
+        }
+
+        .main-title {
+            font-size: 2.5em;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 15px;
+        }
+
+        .hero-image {
+            margin-top: 20px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(255, 107, 0, 0.5); /* Sombra naranja */
+        }
+
+        /* 3. Ofertas especiales */
+        .offers-section {
+            background-color: #4A235A; /* Morado Oscuro */
+        }
+
+        .offer-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #111111;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 2px solid #FF6B00;
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .card h4 {
+            color: #C1FF72; /* Verde Lima para destacar nombres */
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        .price {
+            display: block;
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #FF0000; /* Rojo para destacar precios */
+            margin-top: 10px;
+        }
+
+        /* 4. Promociones temporales */
+        .promos-section {
+            background-color: #111111;
+        }
+
+        .promo-item {
+            padding: 15px;
+            margin: 10px auto;
+            max-width: 350px;
+            border: 1px dashed #FF6B00;
+            border-radius: 5px;
+            text-align: left;
+        }
+
+        .promo-item h4 {
+            color: #FF6B00;
+            text-align: left;
+        }
+
+        .highlight-red {
+            border-color: #FF0000;
+        }
+
+        .highlight-red h4 {
+            color: #FF0000;
+        }
+
+        /* 5. Galería visual */
+        .gallery-section {
+            background-color: #4A235A;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            filter: brightness(0.9);
+        }
+
+        /* 7. Formulario de reservación */
+        .reservation-section {
+            background-color: #111111;
+            border-top: 3px solid #4A235A;
+        }
+
+        .reservation-section form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 350px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .reservation-section input,
+        .reservation-section textarea {
+            padding: 10px;
+            border: 1px solid #FF6B00;
+            border-radius: 5px;
+            background-color: #222222;
+            color: #FFFFFF;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .reservation-section textarea {
+            resize: vertical;
+        }
+
+        .reservation-section .primary-cta {
+            width: 100%;
+            margin-top: 0;
+        }
+
+        /* 8. Footer */
+        .footer {
+            background-color: #4A235A;
+            padding: 20px 15px;
+            font-size: 0.9em;
+            border-top: 2px solid #FF6B00;
+        }
+
+        .footer a {
+            color: #C1FF72;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: #FFFFFF;
+        }
+
+        .terms-link {
+            display: block;
+            margin-top: 10px;
+        }
+
+        /* MEDIA QUERIES para tablet y desktop (Diseño Responsive) */
+        @media (min-width: 768px) {
+            section {
+                padding: 50px 30px;
+            }
+
+            .header {
+                flex-direction: row;
+                justify-content: space-around;
+            }
+
+            .header .logo img {
+                width: 150px;
+            }
+
+            .tagline {
+                font-size: 1.4em;
+            }
+
+            .hero-section {
+                display: flex;
+                flex-direction: row-reverse;
+                align-items: center;
+                text-align: left;
+                padding: 60px 50px;
+            }
+
+            .hero-content {
+                flex: 1;
+                padding-right: 30px;
+            }
+
+            .hero-image {
+                flex: 1;
+                margin-top: 0;
+            }
+
+            .main-title {
+                font-size: 3.5em;
+                text-align: left;
+            }
+
+            .subtitle {
+                font-size: 1.3em;
+                text-align: left;
+            }
+
+            .cta-group {
+                justify-content: flex-start;
+            }
+
+            .offer-cards {
+                flex-direction: row;
+                justify-content: center;
+                gap: 30px;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+
+            .card {
+                flex: 1;
+                max-width: 300px;
+            }
+
+            .promos-section {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .promo-item {
+                max-width: 30%;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 900px;
+                margin: 20px auto 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="logo2.png" alt="Logo Wings Army">
+        </div>
+        <h1 class="tagline">El Sabor que te Asusta de lo Bueno</h1>
+        <a href="#ordenar" class="cta-button primary-cta">ORDENA AHORA</a>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2 class="main-title">¡HALLOWEEN EN WINGS ARMY!</h2>
+                <p class="subtitle">Sabores que dan miedo... de lo buenos</p>
+                <div class="cta-group">
+                    <a href="#ofertas" class="cta-button secondary-cta">Ver Menú Especial</a>
+                    <a href="#reservacion" class="cta-button secondary-cta">Reservar Mesa</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="lugar.png" alt="Wings Army ambiente de Halloween">
+            </div>
+        </section>
+
+        <section id="ofertas" class="offers-section">
+            <h3>Nuestras Tentaciones de la Noche</h3>
+            <div class="offer-cards">
+                <div class="card">
+                    <img src="Alitas.png" alt="Alas Embrujadas">
+                    <h4>Alas Embrujadas</h4>
+                    <p>Nuevo sabor exclusivo. ¡Pide tu dosis de terror y sabor!</p>
+                    <span class="price">$249 MXN</span>
+                </div>
+                <div class="card">
+                    <img src="Bebidas.png" alt="Bebidas Encantadas">
+                    <h4>Bebidas Encantadas</h4>
+                    <p>Cocteles temáticos con un toque mágico. El mood perfecto.</p>
+                    <span class="price">$120 MXN</span>
+                </div>
+                <div class="card">
+                    <img src="postre de calabaza.png" alt="Postre de la Calabaza">
+                    <h4>Postre de la Calabaza</h4>
+                    <p>El final dulce para tu noche de miedo. ¡Edición limitada!</p>
+                    <span class="price">$95 MXN</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="promos-section">
+            <h3>¡No Te Pierdas Estas Noches!</h3>
+            <div class="promo-item highlight-red">
+                <h4>Noche de Halloween (31 octubre)</h4>
+                <p>¡Especiales adicionales y más sorpresas solo por una noche!</p>
+            </div>
+            <div class="promo-item">
+                <h4>Disfrazate y Gana</h4>
+                <p>Ven disfrazado y obtén un descuento sorpresa en tu cuenta.</p>
+            </div>
+            <div class="promo-item">
+                <h4>Kids Special</h4>
+                <p>Menú infantil con sorpresa. ¡Diversión segura para los más pequeños!</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h3>El Ambiente Místico de Wings Army</h3>
+            <div class="gallery-grid">
+                <img src="platillo tematico.png" alt="Platillo temático de Halloween">
+                <img src="espacio.png" alt="Decoración de restaurante">
+                <img src="evento.png" alt="Evento tematico">
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h3>¿Dónde y Cuándo?</h3>
+            <div class="info-details">
+                <p><strong>Dirección:</strong> Arco Sur 120, Campo Nuevo, 91198 Xalapa-Enríquez, Ver.</p>
+                <p><strong>Horarios Especiales:</strong> Consulta nuestros horarios extendidos en octubre.</p>
+                <p><strong>Servicio:</strong> Comer en restaurante, llevar o delivery.</p>
+                <p><strong>Teléfonos y Pedidos:</strong> Llama al 552-981-0902 o haz tu pedido en línea.</p>
+            </div>
+        </section>
+
+        <section id="reservacion" class="reservation-section">
+            <h3>¡Reserva Tu Lugar Aterrador!</h3>
+            <form>
+                <input type="text" placeholder="Nombre" required>
+                <input type="tel" placeholder="Teléfono" required>
+                <input type="date" required>
+                <input type="time" required>
+                <input type="number" placeholder="Personas" min="1" required>
+                <textarea placeholder="Nota especial (ej. ¿Vienen disfrazados?)"></textarea>
+                <button type="submit" class="cta-button primary-cta">Confirmar Reserva</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-media">
+            <a href="#" target="_blank">Facebook</a> |
+            <a href="#" target="_blank">Instagram</a>
+        </div>
+        <p>Contacto adicional: info@wingsarmyxalapa.com</p>
+        <a href="#terminos" class="terms-link">Términos y Condiciones de Promociones</a>
+    </footer>
+
+</body>
+</html>
